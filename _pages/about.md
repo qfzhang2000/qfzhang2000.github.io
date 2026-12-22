@@ -44,6 +44,12 @@ Working Paper
   * With Jia Rong, Zihao Wu, and Yiwen Shen. Submitted
 
 
+Work in Progress
+======
+* Designing Incentives for Enterprise AI Use
+  * With Boer Ouyang and Ying-Ju Chen.
+
+
 Presentation
 ======
 * POMS-China 2026, Xi'an, 2026
