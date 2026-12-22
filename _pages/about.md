@@ -19,6 +19,7 @@ Education
 ======
 * Ph.D. in Operations Management, The Hong Kong University of Science and Technology, 2027 (expected)
   * Supervisors: Ying-Ju Chen and Yiwen Shen
+  * Hong Kong PhD Fellowship Scheme (HKPFS) Awardee
 * MPhil. in Operations Management, The Hong Kong University of Science and Technology, 2024
 * B.S. in Economics, Peking University, 2022
 
