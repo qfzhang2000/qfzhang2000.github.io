@@ -2,7 +2,7 @@
 permalink: /
 title: "About me"
 seo_title: "Qingfa Zhang | Operations Management | HKUST"
-description: "Qingfa Zhang is a PhD candidate in Operations Management at HKUST. His research focuses on resource planning and admission control in service systems."
+description: "Qingfa Zhang is a PhD candidate in Operations Management at HKUST. His research interests lie in resource allocation, incentive design, and decision-making under risk."
 excerpt: "About me"
 author_profile: true
 redirect_from: 
@@ -13,7 +13,7 @@ redirect_from:
 
 This is Qingfa's website. 
 
-Hi, I am Qingfa Zhang, a PhD students in The Hong Kong University of Science and Technology (HKUST). I got my bachelor degree in National School of Development, Peking Universtiy. My research interest lies on resource planning in OM.
+Hi, I am Qingfa Zhang, a PhD students in The Hong Kong University of Science and Technology (HKUST). I got my bachelor degree in National School of Development, Peking Universtiy. My research interests lie in resource allocation, incentive design, and decision-making under risk.
 
 Email: [{{ site.author.email }}](mailto:{{ site.author.email }})
 
