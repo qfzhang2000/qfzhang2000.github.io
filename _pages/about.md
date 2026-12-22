@@ -28,14 +28,14 @@ Working Paper
 ======
 * Optimal Admission Control with Workload and Overwork Effect [[Link]](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5678063)
   * With Yi Chen, Ying-Ju Chen, and Yiwen Shen.
-  * **Major Revision** at *Manufacturing & Service Operations Management*
+  * **Major Revision** at ***Manufacturing & Service Operations Management***
 * Budget Allocation for Utility Loss Minimization in Social Welfare Programs [[Link]](https://www.columbia.edu/~ys2784/research_files/SSRN%20main.pdf) 
   * With Yiwen Shen and Ying-Ju Chen.
-  * **Reject and Resubmit** at *Manufacturing & Service Operations Management*
+  * **Reject and Resubmit** at ***Manufacturing & Service Operations Management***
   * Presented at MSOM 2025
 * A Cost-Tilting Mechanism Design for General Risk-Averse Agents [[Link]](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5150883) 
   * With Yiwen Shen.
-  * **Reject and Resubmit** at *Manufacturing & Service Operations Management*
+  * **Reject and Resubmit** at ***Manufacturing & Service Operations Management***
   * Selected for presentation at the iFORM SIG, MSOM 2026
 * Negative Cross-Impact from Index Investing [[Link]](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5449979) 
   * With Yueting Jiang and Yiwen Shen. Working paper
