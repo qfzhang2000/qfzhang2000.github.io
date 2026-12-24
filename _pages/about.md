@@ -38,7 +38,7 @@ Working Paper
   * Presented at MSOM 2025
 * A Cost-Tilting Mechanism Design for General Risk-Averse Agents [[Link]](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5150883) 
   * With Yiwen Shen. Working paper
-  * Selected for presentation at the iFORM SIG, MSOM 2026
+  * Selected for presentation at the **iFORM SIG, MSOM 2026**
 * Negative Cross-Impact from Index Investing [[Link]](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5449979) 
   * With Yueting Jiang and Yiwen Shen. Working paper
 * Joint Admission and Service Rate Control in Service Systems with Heterogeneous Customers [[Link]](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7246083)
